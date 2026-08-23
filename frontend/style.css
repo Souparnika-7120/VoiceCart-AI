@@ -1,0 +1,120 @@
+/*===================================
+  VoiceCart AI-Basic Styling
+  ===================================*/
+body{
+    font-family:Arial,sans-serif;
+    background-color: #f4f6f8;
+    margin:0;
+    padding:40px;
+    color:#222;
+}
+/*Main heading */
+h1{
+    text-align:center;
+    color:#666;
+}
+/*Voice button*/
+#voiceButton{
+    display:block;
+    margin:30px auto;
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+/*Section headings */
+h2{
+    margin-top:30px;
+}
+/*Recognized command*/
+#recognizedCommand{
+    background-color:white;
+    padding:15px;
+    border-radius:8px;
+    border:1px solid #ddd;
+}
+/* Shopping list*/
+#shoppingList{
+    background-color: white;
+    padding:20px;
+    border-radius:8px;
+    border: 1px solid #ddd;
+    min-height:50px;
+}
+/* ========================================
+   Shopping List Cards
+   ======================================== */
+
+.shopping-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.shopping-item {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.item-name {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.item-details {
+    font-size: 14px;
+    color: #666;
+}
+
+.category {
+    display: inline-block;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    background: #eee;
+    width: fit-content;
+}
+/* ========================================
+   Shopping List Buttons
+   ======================================== */
+
+.item-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+
+.item-buttons button {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+.update-button {
+    background: #eeeeee;
+}
+
+
+.remove-button {
+    background: #eeeeee;
+}
+
+
+.item-buttons button:hover {
+    transform: scale(1.05);
+}

@@ -1,0 +1,5 @@
+fastapi==0.128.8
+uvicorn==0.39.0
+pydantic==2.13.4
+faster-whisper==1.2.1
+sounddevice==0.5.6
